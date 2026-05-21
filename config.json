@@ -1,1 +1,1 @@
-{"status": "inicial", "version": "1.0.0"}
+{"status": "produccion", "db_port": 5432, "api": "online"}
